@@ -1,2 +1,2 @@
-# linear-algegra
+# linear-algebra
 python code
